@@ -1,0 +1,134 @@
+.container {
+  max-width: 448px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid #0000000d;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+  background: #fafafa;
+}
+button {
+  cursor: pointer;
+}
+.header {
+  text-align: center;
+  margin: 0 0 24px;
+}
+.header img {
+  filter: brightness(0.5);
+  max-width: 48px;
+}
+.header .title {
+  margin: 16px 0px 0px;
+  font-size: 24px;
+  color: #171717;
+  font-weight: 700;
+}
+.header .description {
+  font-size: 14px;
+  color: #737373;
+  margin: 16px 0px 0px;
+}
+.sign-in .google-sign-in-button {
+  padding: 8px 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  border-radius: 12px;
+  box-shadow: 0 1px 1px #00000008, 0 0 2px #0000001a, 0 5px 5px #00000008;
+  border: none;
+  background: white;
+  min-height: 48px;
+}
+
+.sign-in .google-sign-in-button:hover {
+  background: #f5f5f5;
+}
+.or-divider {
+  margin: 16px 0px 0px;
+  padding: 8px 0px;
+  color: #737373;
+}
+.email-sign-in-buttons {
+  margin: 0px 0px 16px;
+  padding: 4px;
+  background: #f5f5f5;
+  display: flex;
+  border-radius: 8px;
+}
+
+.or-divider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.or-divider span:nth-child(1),
+.or-divider span:nth-child(3) {
+  width: 100%;
+  border-top: 1px solid #e6e6e6;
+}
+
+.email-sign-in-buttons button {
+  width: 100%;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.email-sign-in-buttons button:nth-child(1) {
+  background: #fff;
+}
+.email-sign-in-buttons button:nth-child(2) {
+  background: #f5f5f5;
+}
+.email-sign-in a:hover {
+  text-decoration-line: underline;
+  cursor: pointer;
+}
+.email-sign-in-container {
+  display: flex;
+  justify-content: space-between;
+}
+.email-sign-in {
+  display: grid;
+  font-family: Inter, sans-serif;
+}
+
+.email-sign-in input {
+  padding: 8px 12px;
+  margin: 8px 0 0;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #e6e6e6;
+}
+.sign-in .email-sign-in:last-child {
+  margin: 16px 0 0;
+}
+.email-sign-in-button {
+  padding: 8px 16px;
+  margin: 16px 0 0;
+  background: #171717 !important;
+  color: white;
+  width: 100%;
+  border-radius: 8px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.terms-of-service {
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  margin: 24px 0 0;
+  color: #737373;
+  text-align: center;
+}
+.terms-of-service a{
+    color: #737373 !important;
+}
+
+
